@@ -33,9 +33,7 @@ I like working close to the operating system in C, building practical security t
 ### 🔐 Security & Detection
 
 **[Hardened Portfolio: basharkhatib.me](https://github.com/221-bashar/hardened-portfolio)**
-A live PHP + MariaDB site on a hardened Ubuntu droplet: CSRF tokens, login lockout against brute force, hardened sessions, Content-Security-Policy and HSTS, a least-privilege database user, a firewall and automatic security updates. `PHP` `MariaDB` `nginx` `Linux`
-
-**[Log Analysis API: Intrusion Detection Service](https://github.com/221-bashar/log-analysis-api)**
+My portfolio site, first run as a hardened PHP + MariaDB app on my own Ubuntu server (strict CSP, CSRF tokens, rate limiting, insert-only DB user, keys-only SSH, two PHP security incidents patched within hours), now served statically from GitHub Pages. `PHP` `nginx` `Linux` `GitHub Pages`
 A containerised REST API that parses Linux auth logs, detects brute-force and intrusion patterns with rule-based anomaly detection, and shows alerts on a web dashboard. `Python` `REST` `Docker`
 
 **Linux Auth Log Analyzer**
