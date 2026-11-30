@@ -34,6 +34,8 @@ I like working close to the operating system in C, building practical security t
 
 **[Hardened Portfolio: basharkhatib.me](https://github.com/221-bashar/hardened-portfolio)**
 My portfolio site, first run as a hardened PHP + MariaDB app on my own Ubuntu server (strict CSP, CSRF tokens, rate limiting, insert-only DB user, keys-only SSH, two PHP security incidents patched within hours), now served statically from GitHub Pages. `PHP` `nginx` `Linux` `GitHub Pages`
+
+**[Log Analysis API: Intrusion Detection Service](https://github.com/221-bashar/log-analysis-api)**
 A containerised REST API that parses Linux auth logs, detects brute-force and intrusion patterns with rule-based anomaly detection, and shows alerts on a web dashboard. `Python` `REST` `Docker`
 
 **Linux Auth Log Analyzer**
@@ -121,4 +123,4 @@ Multi-site enterprise topology with VLAN segmentation, OSPF routing, NAT and ACL
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=221-bashar&layout=compact)
 
 ---
-*Last updated: October 2026*
+*Last updated: November 2026*
